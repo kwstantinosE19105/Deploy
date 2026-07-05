@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8d614d"/>
+      <stop offset="1" stop-color="#d2b392"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1000" height="1200" fill="#f4f1eb"/>
+  <rect x="58" y="58" width="884" height="1084" rx="56" fill="url(#bg)"/>
+  <rect x="112" y="112" width="776" height="976" rx="38" fill="#fff8ed" opacity=".08"/>
+
+  <path d="M130 930 C250 690, 360 620, 520 650 C680 680, 760 790, 870 1030" fill="#eee5d8" opacity=".92"/>
+  <circle cx="520" cy="390" r="150" fill="#eee5d8" opacity=".94"/>
+  <path d="M365 365 C410 185, 675 205, 700 390 C620 315, 455 300, 365 365 Z" fill="#171615" opacity=".78"/>
+  <rect x="135" y="135" width="230" height="340" rx="120" fill="#fff8ed" opacity=".16"/>
+  <path d="M155 980 L850 250" stroke="#fff8ed" stroke-width="3" opacity=".32"/>
+  <path d="M245 220 L890 940" stroke="#171615" stroke-width="2" opacity=".16"/>
+
+  <text x="500" y="1080" text-anchor="middle" fill="#fff8ed" font-size="68" font-family="Georgia" font-weight="400">Anastasis Vergis</text>
+  <rect width="1000" height="1200" filter="url(#grain)" opacity=".26"/>
+</svg>

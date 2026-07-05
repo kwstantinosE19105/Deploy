@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#39485a"/>
+      <stop offset="1" stop-color="#8796a5"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.14"/>
+      </feComponentTransfer>
+      <feBlend mode="multiply" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1200" fill="#eee8de"/>
+  <rect x="72" y="72" width="856" height="1056" rx="42" fill="url(#bg)"/>
+  <path d="M150 1110 C250 860, 355 760, 500 760 C645 760, 750 860, 850 1110 Z" fill="#e9dfd2" opacity="0.92"/>
+  <circle cx="500" cy="470" r="170" fill="#e9dfd2" opacity="0.92"/>
+  <path d="M315 440 C350 260, 655 260, 685 440 C620 365, 390 365, 315 440 Z" fill="#1c1a18" opacity="0.78"/>
+  <path d="M270 210 L730 990" stroke="#fff8ed" stroke-width="2" opacity="0.38"/>
+  <path d="M195 970 L805 290" stroke="#fff8ed" stroke-width="2" opacity="0.24"/>
+  <text x="500" y="1080" text-anchor="middle" fill="#fff8ed" font-size="74" font-family="Georgia" font-weight="400">Artist Two</text>
+  <rect width="1000" height="1200" filter="url(#grain)" opacity="0.24"/>
+</svg>

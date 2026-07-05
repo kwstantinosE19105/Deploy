@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mrsmugge | Artist Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="site-shell" id="siteShell">
+    <div class="background background-default" aria-hidden="true"></div>
+    <div class="background background-left" aria-hidden="true"></div>
+    <div class="background background-right" aria-hidden="true"></div>
+    <div class="wipe" id="wipe" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Go to homepage">
+        <span>Nick</span>
+        <strong>mrsmugge</strong>
+      </a>
+
+      <button class="mobile-menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="home" id="home">
+      <div class="home-intro">
+        <p class="kicker">Independent artist portfolio</p>
+        <h1>two artist, one cup.</h1>
+        <p>
+          Explore the work, process, and selected projects of two contemporary artists.
+        </p>
+      </div>
+
+      <div class="artist-selector" aria-label="Choose an artist">
+        <button class="artist-card artist-card-left" type="button" data-artist="artist1">
+          <span class="artist-number">01</span>
+          <img src="assets/anast.png" alt="Portrait placeholder for Anastasis Vergis" />
+          <span class="artist-name">Anastasis Vergis</span>
+          <span class="artist-discipline">mr smuggle</span>
+        </button>
+
+        <button class="artist-card artist-card-right" type="button" data-artist="artist2">
+          <span class="artist-number">02</span>
+          <img src="assets/don.png" alt="Portrait placeholder for Nikolaos Antonatos" />
+          <span class="artist-name">Nikolaos Antonatos</span>
+          <span class="artist-discipline">nick the quick</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="artist-view" id="artistView" aria-hidden="true">
+      <button class="close-view" id="closeView" type="button" aria-label="Close artist view">×</button>
+
+      <div class="artist-layout">
+        <figure class="featured-photo">
+          <img id="featuredPhoto" src="" alt="" />
+        </figure>
+
+        <article class="artist-info">
+          <p class="kicker" id="artistDiscipline"></p>
+          <h2 id="artistName"></h2>
+
+          <div class="info-block">
+            <h3>About me</h3>
+            <p id="artistAbout"></p>
+          </div>
+
+          <div class="preview-grid" id="previewGrid" aria-label="Artist preview images"></div>
+
+          <div class="artist-actions">
+            <a class="primary-link" id="portfolioLink" href="portfolio.html">View portfolio</a>
+            <a class="secondary-link" href="shop.html">Skills & services</a>
+            <span id="artistLocation">Athens / Available worldwide</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+
+    <div class="video-modal" id="videoModal" aria-hidden="true">
+      <button class="close-video" id="closeVideo" type="button" aria-label="Close video">×</button>
+      <video id="largeVideo" controls playsinline></video>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

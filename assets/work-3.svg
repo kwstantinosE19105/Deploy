@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1300" viewBox="0 0 1100 1300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a46e58"/>
+      <stop offset="1" stop-color="#e0c9af"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="1300" fill="#f4f1eb"/>
+  <rect x="80" y="80" width="940" height="1140" rx="46" fill="url(#g)"/>
+  <circle cx="360" cy="430" r="170" fill="#fff8ed" opacity=".25"/>
+  <path d="M210 950 C390 620, 560 1110, 890 420" fill="none" stroke="#fff8ed" stroke-width="26" stroke-linecap="round" opacity=".6"/>
+  <path d="M160 220 L940 1080" stroke="#1c1a18" stroke-width="2" opacity=".18"/>
+  <text x="550" y="1140" text-anchor="middle" fill="#fff8ed" font-size="72" font-family="Georgia">Soft Signal</text>
+</svg>

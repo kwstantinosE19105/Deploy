@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#39485a"/>
+      <stop offset="1" stop-color="#9aa8b3"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1000" height="1200" fill="#f4f1eb"/>
+  <rect x="58" y="58" width="884" height="1084" rx="56" fill="url(#bg)"/>
+  <rect x="112" y="112" width="776" height="976" rx="38" fill="#fff8ed" opacity=".08"/>
+
+  <path d="M110 1030 C245 790, 340 680, 500 650 C675 617, 805 720, 900 970" fill="#eee5d8" opacity=".92"/>
+  <circle cx="485" cy="372" r="148" fill="#eee5d8" opacity=".94"/>
+  <path d="M300 380 C325 220, 625 155, 700 355 C620 295, 455 310, 300 380 Z" fill="#171615" opacity=".78"/>
+  <circle cx="770" cy="210" r="130" fill="#fff8ed" opacity=".17"/>
+  <path d="M810 1010 L210 170" stroke="#fff8ed" stroke-width="3" opacity=".34"/>
+  <path d="M120 840 C360 650, 600 1110, 890 500" fill="none" stroke="#171615" stroke-width="3" opacity=".16"/>
+
+  <text x="500" y="1080" text-anchor="middle" fill="#fff8ed" font-size="68" font-family="Georgia" font-weight="400">Nikolaos Antonatos</text>
+  <rect width="1000" height="1200" filter="url(#grain)" opacity=".26"/>
+</svg>
